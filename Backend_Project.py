@@ -9,7 +9,10 @@ from langchain_core.output_parsers import StrOutputParser
 
 load_dotenv()
 
-llm = ChatGoogleGenerativeAI(model=os.getenv("Model"))
+llm = ChatGoogleGenerativeAI(
+    model=os.getenv("Model"),
+    api_key=os.getenv("GEMINI_API_KEY"),
+)
 
 # class CustomerComplaint(BaseModel):
 #         customer_name: str
