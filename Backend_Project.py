@@ -10,7 +10,7 @@ from langchain_core.output_parsers import StrOutputParser
 load_dotenv()
 
 llm = ChatGoogleGenerativeAI(
-    model=os.getenv("Model"),
+    model=os.getenv("MODEL"),
     api_key=os.getenv("GEMINI_API_KEY"),
 )
 
