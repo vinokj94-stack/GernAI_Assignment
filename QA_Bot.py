@@ -27,4 +27,4 @@ if "history" not in st.session_state:
 if question:
     st.chat_message("user").write(question)
     answer = agent(st.session_state.history, question)
-    st.chat_message("assistant").write(answer)2287
+    st.chat_message("assistant").write(answer)
