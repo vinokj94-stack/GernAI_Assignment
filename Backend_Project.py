@@ -48,4 +48,4 @@ def agent(history , question):
 
 # if __name__ == "__main__" :
 #     history = []
-#     print("Bot: " , agent(history, "Hello AI, I am a Junior QA Engineer and my name is Vinoth"))
+#     print("Bot: " , agent(history, "Hello AI, I am a Junior QA Engineer and my name is Vinoth")) 
